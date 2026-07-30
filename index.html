@@ -14,54 +14,24 @@
       content="Interior design, architecture and turnkey execution from first drawing to final handover."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/office-executive.jpg" />
+    <meta property="og:image" content="assets/hero-executive-suite.png" />
     <title>MEMAAR Design Group | Interior Design &amp; Turnkey Execution</title>
     <link
       rel="icon"
-      href="assets/memaar-monogram-original.png"
+      href="assets/memaar-logo-client.png"
       type="image/png"
     />
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=20260730-4" />
+    <script src="script.js?v=20260730-4" defer></script>
   </head>
 
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <svg
-      class="brand-filter-definitions"
-      width="0"
-      height="0"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <filter
-        id="remove-logo-background"
-        x="-10%"
-        y="-10%"
-        width="120%"
-        height="120%"
-        color-interpolation-filters="sRGB"
-      >
-        <feColorMatrix
-          type="matrix"
-          values="
-            1 0 0 0 0
-            0 1 0 0 0
-            0 0 1 0 0
-            .2126 .7152 .0722 0 0
-          "
-        />
-        <feComponentTransfer>
-          <feFuncA type="linear" slope="1.8" intercept="-0.18" />
-        </feComponentTransfer>
-      </filter>
-    </svg>
-
     <div class="site-loader" aria-hidden="true">
       <div class="site-loader-inner">
         <img
-          src="assets/memaar-logo-original.png"
+          src="assets/memaar-logo-client.png"
           alt=""
         />
         <span></span>
@@ -72,7 +42,7 @@
       <a class="brand" href="#top" aria-label="MEMAAR Design Group home">
         <img
           class="brand-logo-original"
-          src="assets/memaar-logo-original.png"
+          src="assets/memaar-logo-client.png"
           alt="MEMAAR Design Group"
         />
       </a>
@@ -113,46 +83,122 @@
 
     <main id="main">
       <section class="hero" id="top">
-        <div class="hero-copy">
-          <p class="overline">Interior architecture · Turnkey execution</p>
-          <h1>
-            Design that holds
-            <span>up on paper.</span>
-            <em>And on site.</em>
-          </h1>
-          <p class="hero-intro">
-            MEMAAR brings design, technical coordination and skilled execution
-            into one accountable practice—for homes, workplaces, retail and
-            architecture across Navi Mumbai and beyond.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-gold" href="#work">
-              View selected work <span aria-hidden="true">↓</span>
-            </a>
-            <a class="underlined-link" href="#contact">Discuss a project</a>
+        <div
+          class="hero-project"
+          aria-label="Featured MEMAAR projects"
+          data-slide-interval="5000"
+        >
+          <div class="hero-slides">
+            <figure
+              class="hero-slide is-active"
+              data-category="01 / Workplace"
+              data-title="Executive Suite"
+              data-location="Navi Mumbai"
+            >
+              <img
+                src="assets/hero-executive-suite.png"
+                alt="Executive office with timber, marble and integrated lighting by MEMAAR"
+              />
+            </figure>
+            <figure
+              class="hero-slide"
+              data-category="02 / Commercial"
+              data-title="Perfume Workplace"
+              data-location="Navi Mumbai"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/hero-perfume-workplace.png"
+                alt="Timber-lined perfume workplace designed by MEMAAR"
+              />
+            </figure>
+            <figure
+              class="hero-slide hero-slide-portrait"
+              data-category="03 / Workplace"
+              data-title="Contemporary Workspace"
+              data-location="Navi Mumbai"
+              aria-hidden="true"
+            >
+              <img
+                class="hero-slide-backdrop"
+                src="assets/hero-contemporary-workspace.png"
+                alt=""
+                aria-hidden="true"
+              />
+              <img
+                class="hero-slide-foreground"
+                src="assets/hero-contemporary-workspace.png"
+                alt="Contemporary open office workspace designed by MEMAAR"
+              />
+            </figure>
+            <figure
+              class="hero-slide"
+              data-category="04 / Residential"
+              data-title="Warm Residence"
+              data-location="Navi Mumbai"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/hero-warm-residence.png"
+                alt="Warm residential living room designed by MEMAAR"
+              />
+            </figure>
           </div>
-        </div>
 
-        <div class="hero-project">
-          <img
-            src="assets/office-executive.jpg"
-            alt="Executive office with timber and marble finishes by MEMAAR"
-          />
-          <div class="hero-project-caption">
+          <div class="hero-cinematic-shade" aria-hidden="true"></div>
+
+          <div class="hero-copy">
+            <p class="overline">Interior architecture · Turnkey execution</p>
+            <h1>
+              Design that holds
+              <span>up on paper.</span>
+              <em>And on site.</em>
+            </h1>
+            <p class="hero-intro">
+              MEMAAR brings design, technical coordination and skilled
+              execution into one accountable practice—from first drawing to
+              final handover.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-gold" href="#work">
+                View selected work <span aria-hidden="true">↓</span>
+              </a>
+              <a class="underlined-link" href="#contact">Discuss a project</a>
+            </div>
+          </div>
+
+          <div class="hero-project-caption" aria-live="off">
             <span>01 / Workplace</span>
             <strong>Executive Suite</strong>
             <small>Navi Mumbai</small>
           </div>
-        </div>
 
-        <div class="hero-drawing">
-          <img
-            src="assets/drawing-layout.jpg"
-            alt="Technical layout drawing prepared by MEMAAR"
-          />
-          <span>Planning / Coordination / Detail</span>
-        </div>
+          <div class="hero-carousel-controls">
+            <button
+              class="hero-carousel-button hero-carousel-previous"
+              type="button"
+              aria-label="View previous project"
+            >
+              Previous
+            </button>
+            <div class="hero-carousel-timer" aria-hidden="true">
+              <span class="hero-carousel-current">01</span>
+              <i><b></b></i>
+              <span>04</span>
+            </div>
+            <button
+              class="hero-carousel-button hero-carousel-next"
+              type="button"
+              aria-label="View next project"
+            >
+              Next
+            </button>
+          </div>
 
+          <p class="hero-scroll-cue" aria-hidden="true">
+            Scroll to explore
+          </p>
+        </div>
       </section>
 
       <div class="brand-ribbon" aria-label="MEMAAR principles">
@@ -197,13 +243,14 @@
 
         <div class="studio-signature">
           <img
-            src="assets/memaar-logo-original.png"
-            alt="MEMAAR Design Group"
+            src="assets/talha-kazi-managing-director.png"
+            alt="Talha Kazi, Managing Director of MEMAAR Design Group"
           />
-          <p>
-            A design and build practice grounded in
-            <strong>creativity, quality and integrity.</strong>
-          </p>
+          <div class="studio-portrait-caption">
+            <span>Managing Director</span>
+            <strong>Talha Kazi</strong>
+            <small>21+ years of industry experience</small>
+          </div>
         </div>
 
         <div class="studio-facts">
@@ -212,8 +259,8 @@
             <span>Years of director-level industry experience</span>
           </div>
           <div>
-            <strong>01</strong>
-            <span>Coordinated team from design to handover</span>
+            <strong>100+</strong>
+            <span>Projects completed</span>
           </div>
           <div>
             <strong>360°</strong>
@@ -346,21 +393,21 @@
           <button
             class="project-card"
             type="button"
-            data-title="Boutique Workplace"
+            data-title="Perfume Workplace"
             data-category="Commercial"
             data-image="assets/office-boutique.jpg"
-            data-alt="Bright boutique workplace interior by MEMAAR"
-            aria-label="View Boutique Workplace project"
+            data-alt="Perfume workplace interior by MEMAAR"
+            aria-label="View Perfume Workplace project"
           >
             <span class="project-image">
               <img
                 src="assets/office-boutique.jpg"
-                alt="Bright boutique workplace interior by MEMAAR"
+                alt="Perfume workplace interior by MEMAAR"
               />
             </span>
             <span class="project-meta">
               <small>03 / Commercial</small>
-              <strong>Boutique Workplace</strong>
+              <strong>Perfume Workplace</strong>
               <i aria-hidden="true">View project ↗</i>
             </span>
           </button>
@@ -509,7 +556,7 @@
       <section class="contact section" id="contact">
         <div class="contact-brand">
           <img
-            src="assets/memaar-logo-original.png"
+            src="assets/memaar-logo-client.png"
             alt="MEMAAR Design Group"
           />
           <div>
@@ -666,7 +713,7 @@
     <footer class="site-footer">
       <a class="footer-brand" href="#top" aria-label="Back to top">
         <img
-          src="assets/memaar-logo-original.png"
+          src="assets/memaar-logo-client.png"
           alt="MEMAAR Design Group"
         />
       </a>
